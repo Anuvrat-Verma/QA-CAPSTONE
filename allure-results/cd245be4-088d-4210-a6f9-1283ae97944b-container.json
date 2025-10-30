@@ -1,0 +1,1 @@
+{"uuid":"cd245be4-088d-4210-a6f9-1283ae97944b","name":"testcases.browserstack.setUp","children":["d57eb274-531f-4feb-8f97-6bce076fa4f8"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1761726871693,"stop":1761726892948}],"afters":[],"start":1761726871689,"stop":1761726892948}
